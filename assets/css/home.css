@@ -1,0 +1,520 @@
+.hero--home {
+    position: relative;
+    padding: 28px 0 35px;
+    overflow: hidden;
+    background:
+        radial-gradient(1200px 400px at 92% 10%, rgba(16, 185, 129, 0.18), transparent 60%),
+        radial-gradient(900px 360px at 8% 82%, rgba(37, 99, 235, 0.12), transparent 58%);
+}
+
+.hero--home::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: linear-gradient(rgba(255, 255, 255, 0.32) 1px, transparent 1px), linear-gradient(90deg, rgba(255, 255, 255, 0.32) 1px, transparent 1px);
+    background-size: 40px 40px;
+    opacity: 0.28;
+    pointer-events: none;
+}
+
+.hero-home-wrap {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    gap: 44px;
+    align-items: center;
+}
+
+.hero-home-content {
+    max-width: 600px;
+}
+
+.hero-home-title {
+    margin: 9px 0 15px;
+    font-size: clamp(1rem, 4.3vw, 2rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    background: linear-gradient(95deg, #10b981 2%, #22c55e 35%, #14b8a6 92%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.hero-home-lead {
+    margin: 0;
+    max-width: 60ch;
+    color: #334155;
+    font-size: 1.12rem;
+    line-height: 1.5;
+}
+
+.hero-home-actions {
+    margin-top: 26px;
+}
+
+.hero-home-cta {
+    background: linear-gradient(92deg, #10b981, #2dd4bf);
+    border: 0;
+    box-shadow: 0 10px 24px rgba(16, 185, 129, 0.24);
+}
+
+.hero-home-counters {
+    margin-top: 25px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 26px;
+}
+
+.hero-counter-item {
+    min-width: 150px;
+}
+
+.hero-counter-value {
+    font-size: clamp(2rem, 3.1vw, 3.1rem);
+    line-height: 1;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.hero-counter-line {
+    display: block;
+    width: 116px;
+    height: 8px;
+    border-radius: 999px;
+    margin-top: 8px;
+}
+
+.hero-counter-line--yellow {
+    background: #facc15;
+}
+
+.hero-counter-line--purple {
+    background: #a78bfa;
+}
+
+.hero-counter-line--blue {
+    background: #60a5fa;
+}
+
+.hero-counter-label {
+    margin-top: 5px;
+    color: #334155;
+    font-size: 1.05rem;
+}
+
+.hero-home-media {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.hero-home-col {
+    display: grid;
+    gap: 18px;
+}
+
+.hero-home-col--offset {
+    margin-top: 42px;
+}
+
+.hero-media-card {
+    background-size: cover;
+    background-position: center;
+    border-radius: 20px;
+    box-shadow: 0 14px 30px rgba(15, 23, 42, 0.17);
+    border: 1px solid rgba(255, 255, 255, 0.72);
+    position: relative;
+    overflow: hidden;
+    transition: transform 0.25s ease;
+}
+
+.hero-media-card::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(to top, rgba(15, 23, 42, 0.14), transparent 45%);
+}
+
+.hero-media-card:hover {
+    transform: translateY(-4px) scale(1.01);
+}
+
+.hero-media-card--lg {
+    height: 210px;
+}
+
+.hero-media-card--md {
+    height: 186px;
+}
+
+.home-section-intro {
+    margin: 0 auto 30px;
+}
+
+.home-section-intro--center {
+    max-width: 720px;
+    text-align: center;
+}
+
+.home-section-intro h2 {
+    margin: 12px 0 10px;
+    font-size: clamp(1.8rem, 3.2vw, 2.9rem);
+    line-height: 1.1;
+    letter-spacing: -0.02em;
+    background: linear-gradient(95deg, #10b981 2%, #22c55e 35%, #14b8a6 92%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+}
+
+.home-section-intro p {
+    margin: 0;
+    color: #475569;
+    font-size: 1.04rem;
+}
+
+.features-grid--home {
+    margin-top: 34px;
+    gap: 22px;
+}
+
+.feature-home-card {
+    position: relative;
+    border-radius: 20px;
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    box-shadow: 0 12px 24px rgba(15, 23, 42, 0.08);
+    padding: 26px 22px 20px;
+    min-height: 265px;
+    display: flex;
+    flex-direction: column;
+}
+
+.feature-home-card h3 {
+    margin: 0;
+    font-size: 1.32rem;
+}
+
+.feature-home-card p {
+    margin: 12px 0 18px;
+    color: #475569;
+}
+
+.feature-icon--home {
+    width: 60px;
+    height: 60px;
+    border-radius: 18px;
+    background: linear-gradient(145deg, rgba(16, 185, 129, 0.2), rgba(45, 212, 191, 0.16));
+    margin-bottom: 16px;
+}
+
+.feature-home-link {
+    width: 44px;
+    height: 44px;
+    margin-top: auto;
+    border-radius: 999px;
+    border: 1px solid rgba(15, 23, 42, 0.16);
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.2rem;
+    color: #0f172a;
+    transition: all 0.2s ease;
+}
+
+.feature-home-link:hover {
+    color: #ffffff;
+    border-color: transparent;
+    background: linear-gradient(92deg, #10b981, #2dd4bf);
+    transform: translateX(2px);
+}
+
+.carousel-actions--center {
+    justify-content: center;
+    margin-bottom: 16px;
+}
+
+.section--doctors {
+    padding-top: 36px;
+}
+
+.doctors-home-shell {
+    position: relative;
+    padding: 30px 26px;
+    border-radius: 26px;
+    border: 1px solid rgba(148, 163, 184, 0.24);
+    background:
+        radial-gradient(800px 220px at 0% 0%, rgba(37, 99, 235, 0.09), transparent 65%),
+        radial-gradient(700px 220px at 100% 0%, rgba(16, 185, 129, 0.1), transparent 64%),
+        rgba(255, 255, 255, 0.78);
+    backdrop-filter: blur(4px);
+}
+
+.doctors-home-intro {
+    margin-bottom: 24px;
+}
+
+.doctors-carousel-actions {
+    margin-bottom: 18px;
+}
+
+.doctor-nav-btn {
+    width: 46px;
+    height: 46px;
+    border-radius: 50%;
+    padding: 0;
+    font-size: 1.2rem;
+    border-color: rgba(15, 23, 42, 0.18);
+}
+
+.doctor-nav-btn:hover {
+    border-color: transparent;
+    color: #fff;
+    background: linear-gradient(92deg, #10b981, #2dd4bf);
+}
+
+.doctor-carousel {
+    margin-top: 6px;
+    position: relative;
+}
+
+.section-head {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 16px;
+    margin-bottom: 18px;
+}
+
+.section-head h2 {
+    margin: 10px 0 8px;
+    font-size: clamp(1.5rem, 2vw, 2.2rem);
+}
+
+.section-head p {
+    margin: 0;
+    max-width: 60ch;
+    color: var(--gris);
+}
+
+.carousel-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+.doctor-carousel {
+    overflow: hidden;
+}
+
+.doctor-carousel-track {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(320px, 1fr);
+    gap: 16px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    padding: 2px 2px 12px;
+    scrollbar-width: thin;
+    scrollbar-color: #14b8a6 #dbeafe;
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+}
+
+.doctor-carousel-track::-webkit-scrollbar {
+    height: 12px;
+}
+
+.doctor-carousel-track::-webkit-scrollbar-track {
+    background: linear-gradient(90deg, #e2e8f0, #cbd5e1);
+    border-radius: 999px;
+}
+
+.doctor-carousel-track::-webkit-scrollbar-thumb {
+    background: linear-gradient(90deg, #10b981, #14b8a6);
+    border-radius: 999px;
+    border: 2px solid #dbeafe;
+}
+
+.doctor-carousel-track::-webkit-scrollbar-thumb:hover {
+    background: linear-gradient(90deg, #059669, #0d9488);
+}
+
+.doctor-carousel-track>* {
+    scroll-snap-align: start;
+}
+
+.doctor-carousel-track .card {
+    min-height: 220px;
+}
+
+.doctor-home-card {
+    border-radius: 20px;
+    border: 1px solid rgba(148, 163, 184, 0.28);
+    background: linear-gradient(180deg, rgba(255, 255, 255, 1), rgba(248, 252, 255, 0.96));
+    box-shadow: 0 16px 28px rgba(15, 23, 42, 0.1);
+    padding: 22px;
+    transition: transform 0.24s ease, box-shadow 0.24s ease;
+}
+
+.doctor-home-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 22px 32px rgba(15, 23, 42, 0.14);
+}
+
+.doctor-card-top {
+    display: flex;
+    align-items: flex-start;
+    gap: 14px;
+}
+
+.doctor-card-copy {
+    min-width: 0;
+}
+
+.doctor-card-title {
+    margin: 0 0 8px;
+    font-size: 1.12rem;
+    line-height: 1.25;
+}
+
+.doctor-spec-badge {
+    font-size: 0.77rem;
+}
+
+.doctor-card-meta {
+    color: var(--gris);
+    font-size: 0.95rem;
+    margin: 14px 0 10px;
+}
+
+.doctor-meta-row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    margin: 14px 0 12px;
+}
+
+.doctor-exp {
+    color: var(--gris);
+    font-size: 0.95rem;
+}
+
+.doctor-rating-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    background: #ecfeff;
+    color: #0f766e;
+    border: 1px solid #99f6e4;
+    border-radius: 999px;
+    padding: 4px 10px;
+    font-size: 0.85rem;
+    font-weight: 700;
+}
+
+.doctor-home-rating {
+    margin: 0 0 14px;
+}
+
+.doctor-home-actions {
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .hero--home {
+        padding-top: 38px;
+    }
+
+    .hero-home-wrap {
+        grid-template-columns: 1fr;
+        gap: 24px;
+    }
+
+    .hero-home-title {
+        font-size: clamp(2rem, 8.2vw, 2.9rem);
+    }
+
+    .hero-home-lead {
+        font-size: 1rem;
+    }
+
+    .hero-home-actions .btn {
+        width: 100%;
+    }
+
+    .hero-home-counters {
+        margin-top: 30px;
+        gap: 18px;
+    }
+
+    .hero-counter-item {
+        min-width: 0;
+    }
+
+    .hero-home-media {
+        grid-template-columns: 1fr;
+        gap: 14px;
+    }
+
+    .hero-home-col,
+    .hero-home-col--offset {
+        margin-top: 0;
+        gap: 14px;
+    }
+
+    .hero-media-card--lg,
+    .hero-media-card--md {
+        height: 205px;
+    }
+
+    .home-section-intro {
+        margin-bottom: 22px;
+    }
+
+    .home-section-intro h2 {
+        font-size: clamp(1.6rem, 8vw, 2.35rem);
+    }
+
+    .home-section-intro p {
+        font-size: 1rem;
+    }
+
+    .feature-home-card {
+        min-height: 0;
+    }
+
+    .carousel-actions--center {
+        justify-content: stretch;
+    }
+
+    .carousel-actions--center .btn {
+        flex: 1;
+    }
+
+    .doctors-home-shell {
+        padding: 22px 16px;
+    }
+
+    .doctor-carousel-track {
+        grid-auto-columns: minmax(270px, 1fr);
+        padding-bottom: 10px;
+    }
+
+    .doctor-carousel-track::-webkit-scrollbar {
+        height: 10px;
+    }
+
+    .doctor-nav-btn {
+        width: 44px;
+        height: 44px;
+    }
+
+    .section-head {
+        flex-direction: column;
+        align-items: stretch;
+    }
+}
